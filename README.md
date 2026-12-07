@@ -1,5 +1,9 @@
 # The Night Ferry
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/apx500/the-night-ferry/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/apx500/the-night-ferry/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 An original point-and-click adventure for make.fun's *Make the best point and click game* bounty, built as `@nur-arifin`.
 
 **The story.** Sinta, a lighthouse keeper's apprentice at Pelangi Bay, has one hour before the last ferry of the season feels her way in through the fog. The harbour lamp is dark, its lens is filmed with salt, and Pak Ranu — the retired keeper who taught her everything — is too cold in his armchair to remember where the matches are. Light the stove, warm the old man, and he will remember. Fill the lamp before you strike the match — *oil first, flame second* — polish the lens, then ring the fog bell and bring her home.
