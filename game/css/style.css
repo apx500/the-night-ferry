@@ -1,0 +1,43 @@
+/* The Night Ferry — page shell. The game itself is painted entirely on the canvas;
+   this sheet only frames it: a deep harbour-night backdrop, a centred stage and a
+   soft shadow so the painted scene reads like a lit window. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #070b16 radial-gradient(1200px 700px at 50% 30%, #101a30 0%, #070b16 70%);
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  width: min(98vw, 1280px);
+  padding: 10px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #0a1020;
+  border: 1px solid #2a3a5c;
+  border-radius: 6px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 4px rgba(20, 30, 55, 0.6);
+  cursor: default;
+}
+
+#game.hot { cursor: pointer; }
+#game.item { cursor: copy; }
+
+#fallback {
+  display: none;
+  color: #c8d4ea;
+  text-align: center;
+}
